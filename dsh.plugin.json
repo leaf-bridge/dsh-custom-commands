@@ -1,0 +1,12 @@
+{
+  "name": "dsh-custom-commands",
+  "description": "User-defined slash commands for the DeepSeek Harness web GUI",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-custom-commands",
+    "inject": []
+  },
+  "client": {
+    "platform": "web"
+  }
+}
