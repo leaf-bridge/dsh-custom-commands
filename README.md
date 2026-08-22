@@ -1,5 +1,9 @@
 # dsh-custom-commands
 
+[![npm version](https://img.shields.io/npm/v/dsh-custom-commands)](https://www.npmjs.com/package/dsh-custom-commands)
+[![CI](https://github.com/leaf-bridge/dsh-custom-commands/actions/workflows/ci.yml/badge.svg)](https://github.com/leaf-bridge/dsh-custom-commands/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/dsh-custom-commands)](https://github.com/leaf-bridge/dsh-custom-commands/blob/main/LICENSE)
+
 Codex / Claude-Code-style **user-defined slash commands** for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) web GUI. Each command is a Markdown file (frontmatter + prompt-template body); typing `/` in the composer opens a picker, and picking a command inserts its template body into the draft.
 
 ```text
