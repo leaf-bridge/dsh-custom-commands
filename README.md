@@ -21,6 +21,14 @@ Commands live only on your machine; the plugin reads nothing in the workspace ex
 
 ## Install
 
+From the npm registry (once published):
+
+```sh
+dsh plugin --profile web add dsh-custom-commands
+```
+
+From source:
+
 ```sh
 cd dsh-custom-commands
 npm install
